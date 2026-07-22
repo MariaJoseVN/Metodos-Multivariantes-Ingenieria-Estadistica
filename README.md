@@ -104,7 +104,7 @@ install.packages(c("aplpack", "andrews", "GGally", "MVN", "DescTools", "biotools
                    "neuralnet", "epubr", "tm", "wordcloud", "sf", "ggplot2", "here"))
 ```
 
-## ✍️ Autoras
+## ✍️ Autores
 
 **María José Valderrama Nuñez** · [@MariaJoseVN](https://github.com/MariaJoseVN)
 **Tamar Rojas Castillo** · [@TamarIRC](https://github.com/TamarIRC)
